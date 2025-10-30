@@ -1,0 +1,36 @@
+{
+  "name": "Nour-AI",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typeorm": "TS_NODE_PROJECT=tsconfig.typeorm.json typeorm-ts-node-commonjs -d ./typeorm.config.ts",
+    "db:migrate": "TS_NODE_PROJECT=tsconfig.typeorm.json typeorm-ts-node-commonjs -d ./typeorm.config.ts migration:run",
+    "db:revert": "TS_NODE_PROJECT=tsconfig.typeorm.json typeorm-ts-node-commonjs -d ./typeorm.config.ts migration:revert",
+    "db:generate": "TS_NODE_PROJECT=tsconfig.typeorm.json typeorm-ts-node-commonjs -d ./typeorm.config.ts migration:generate"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "pg": "^8.11.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "reflect-metadata": "^0.1.13",
+    "typeorm": "^0.3.20",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.2.25",
+    "@types/react-dom": "^18.2.11",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.3",
+    "tailwindcss": "^3.4.4",
+    "postcss": "^8.4.38",
+    "autoprefixer": "^10.4.16",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
